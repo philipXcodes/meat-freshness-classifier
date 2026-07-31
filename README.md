@@ -49,7 +49,19 @@ binary task, only the **Fresh** and **Spoiled** folders are used.
 
 ## Team
 
-- Name / Registration Number / GitHub username (add each member here)
+- Name / Registration Number / GitHub username 
+
+1. Okene Jasper Chiburuoma / 22/EG/CV/1516 / okenejasper1-Eng
+2. Ese Eric Abasiodu Seth / 22/EG/CV/1469 / ericese317-ctrl
+3. Samuel Solomon Esik / 22/EG/CV/1514
+4. Nwachukwu Lawrence Uche / 23/EG/CV/020 / LaurentiLawrence
+5. Kelvin Uko / 23/EG/CV/094 / kelvinuko616-eng
+6. David Edet Philip / 23/EG/CV/027 / philipXcodes
+7. Eduwem Fortune Dianabasi / 22/EG/CV/1484 / feduwem141-dev
+8. Okon Elisha Akaninyene / 22/EG/CV/1421 / mrvaluable47-prog
+9. Daniel Kingsley Uwem / 23/EG/CV/054 / kingsleyuwem567-boop
+10. Mendie Charles Francis / 22/EG/CV/1482 / fineboyyterry345-maker
+11. Udoh Aka Intense Etinam / 22/EG/CV/1459
 
 ## Report (100–150 words)
 
