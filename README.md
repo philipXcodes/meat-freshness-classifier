@@ -53,5 +53,9 @@ binary task, only the **Fresh** and **Spoiled** folders are used.
 
 ## Report (100–150 words)
 
-_Add your write-up here: dataset source, how to use the app, challenges
+ dataset source, how to use the app, challenges
 encountered, and solutions._
+
+This project classifies meat as Fresh or Spoilt using a Convolutional Neural Network built with MobileNetV2 transfer learning. The dataset used is the Meat Freshness Image Dataset from Kaggle, filtered to the Fresh and Spoiled classes for binary classification. To use the app, upload a photo of meat (JPG, PNG, or WEBP) and the model returns a prediction with a confidence percentage.
+
+The biggest challenge was deployment: Streamlit Cloud initially built the app using Python 3.14, which no version of TensorFlow currently supports, causing repeated dependency errors. This was resolved by manually setting the Python version to 3.11 in Streamlit's advanced deployment settings before redeploying. A second issue was webp image uploads failing. It was fixed by expanding the accepted file types in the uploader. The final model achieved 99.66% validation accuracy.
